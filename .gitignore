@@ -1,0 +1,15 @@
+# Google OAuth
+token.json
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+.env
