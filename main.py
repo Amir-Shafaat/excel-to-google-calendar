@@ -10,7 +10,7 @@ Features:
 - Asks user how to resolve conflicts
 - Handles expired OAuth tokens automatically
 
-Author: (Your Name)
+Author: Amir, Reza
 """
 
 import os
