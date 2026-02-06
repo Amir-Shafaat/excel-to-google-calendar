@@ -68,7 +68,7 @@ from version control for security reasons.
 
 1. Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/excel-to-google-calendar.git
+git clone https://github.com/Amir-Shafaat/excel-to-google-calendar.git
 cd excel-to-google-calendar
 
 
