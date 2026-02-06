@@ -109,7 +109,16 @@ def parse_persian_datetime(value):
         return None
 
     jy, jm, jd, h, m = map(int, match.groups())
+    jy = int(jy)
+
+    #Jalali year sanity check
+    if jy > 1500:
+        return None #Not a valid Jalali year
+    h = int(h) if h else 0
+    m = int(m) if m else 0
+    
     return jdatetime.datetime(jy, jm, jd, h, m).togregorian()
+
 
 
 def to_iso_datetime(value, tz_name):
